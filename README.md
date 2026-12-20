@@ -3,7 +3,7 @@ Bio researcher & software engineer
 
 ## Personal Projects:
 - ♀️ [Her-dle](https://her-dle.katrinaconnors.com/), an educational game for Women's History month
-- 🐾 [Paws For Alarm](http://www.pawsforalarm.org/), a site that consolidates foster/adoption info for shelter animals
+- 🐾 [Paws For Alarm](https://github.com/katconnors/pawsforalarm), a site that consolidates foster/adoption info for shelter animals
 
 ## Open Source Contribution Highlights:
 #### 🏫 [SF Civic Tech, Compass team](https://github.com/sfbrigade/compass):
